@@ -23,7 +23,7 @@
                     "open_issues": 104,
                     "owner": "yaqwsx",
                     "repo": "KiKit",
-                    "stars": 2081,
+                    "stars": 2083,
                     "topics": [
                       "automation",
                       "kicad",
@@ -104,7 +104,7 @@
                     "open_issues": 49,
                     "owner": "Bouni",
                     "repo": "kicad-jlcpcb-tools",
-                    "stars": 2168,
+                    "stars": 2176,
                     "topics": [
                       "action-plugin",
                       "eda",
@@ -526,10 +526,10 @@
                     "language": "Java",
                     "license": "GPL-3.0",
                     "last_commit": "2026-12-01T22:03:04Z",
-                    "open_issues": 36,
+                    "open_issues": 43,
                     "owner": "freerouting",
                     "repo": "freerouting",
-                    "stars": 2304,
+                    "stars": 2316,
                     "topics": [
                       "auto-route",
                       "auto-router",
@@ -565,7 +565,7 @@
                     "open_issues": 50,
                     "owner": "devbisme",
                     "repo": "skidl",
-                    "stars": 1739,
+                    "stars": 1743,
                     "topics": [
                       "eda",
                       "electronics",
@@ -592,7 +592,7 @@
                     "open_issues": 10,
                     "owner": "yaqwsx",
                     "repo": "PcbDraw",
-                    "stars": 1462,
+                    "stars": 1463,
                     "topics": [
                       "kicad",
                       "pcb",
@@ -677,7 +677,7 @@
                     "open_issues": 6,
                     "owner": "sethhillbrand",
                     "repo": "kicad_templates",
-                    "stars": 792,
+                    "stars": 793,
                     "topics": [
                       "kicad",
                       "kicad-templates"
@@ -781,7 +781,7 @@
                     "open_issues": 1,
                     "owner": "Steffen-W",
                     "repo": "Import-LIB-KiCad-Plugin",
-                    "stars": 277,
+                    "stars": 278,
                     "topics": [
                       "kicad",
                       "library",
@@ -931,7 +931,7 @@
                     "open_issues": 0,
                     "owner": "hridaya423",
                     "repo": "silkreel",
-                    "stars": 52,
+                    "stars": 54,
                     "topics": [
                       "animation",
                       "canvas",
@@ -999,33 +999,12 @@
                 },
                 {
                   "node_type": "item",
-                  "title": "KiCad AI Router",
-                  "description": "KiCad 10 plugin that plans routing strategy with an LLM and routes/finishes boards with the TraceMaker engine — via patterns, escape routing, copper pours and cleanup. GPL-3.0.",
-                  "children": [],
-                  "repo_info": {
-                    "archived": false,
-                    "description": "KiCad 10 plugin + backend: deterministic, gate-verified PCB routing with an LLM as strategy-only orchestrator",
-                    "homepage": null,
-                    "id": 1468091067,
-                    "language": "Python",
-                    "license": "GPL-3.0",
-                    "last_commit": "2026-12-02T06:32:02Z",
-                    "open_issues": 37,
-                    "owner": "kaushikray2",
-                    "repo": "kicad-ai-router",
-                    "stars": 11,
-                    "topics": []
-                  },
-                  "first_seen": "2026-11-27T18:46:23.732Z"
-                },
-                {
-                  "node_type": "item",
                   "title": "Cherry Blossom",
                   "description": "Open-source (AGPL-3.0) schematic and PCB editor that runs in the browser. Imports KiCad projects, boards and schematics, and exports a KiCad project with its 3D models, plus Gerbers, Altium and STEP. Autorouter, copper pours, DRC and ERC; in the hosted app, Claude, ChatGPT or Cursor can design boards in it over MCP.",
                   "children": [],
                   "repo_info": {
                     "archived": false,
-                    "description": "Open-source AI PCB design in your browser: schematic, PCB layout, autorouter, DRC, KiCad import, Gerber/KiCad/Altium/STEP export. Design boards with Claude, ChatGPT or Cursor over MCP.",
+                    "description": "The native AI PCB design software. Design boards with Claude, ChatGPT or Cursor over MCP.",
                     "homepage": "https://www.trycherryblossom.com",
                     "id": 1301041367,
                     "language": "TypeScript",
@@ -1034,7 +1013,7 @@
                     "open_issues": 6,
                     "owner": "cherryblossomhq",
                     "repo": "pcb-editor",
-                    "stars": 10,
+                    "stars": 14,
                     "topics": [
                       "ai",
                       "ai-agents",
@@ -1059,6 +1038,27 @@
                     ]
                   },
                   "first_seen": "2026-11-23T21:01:44.224Z"
+                },
+                {
+                  "node_type": "item",
+                  "title": "KiCad AI Router",
+                  "description": "KiCad 10 plugin that plans routing strategy with an LLM and routes/finishes boards with the TraceMaker engine — via patterns, escape routing, copper pours and cleanup. GPL-3.0.",
+                  "children": [],
+                  "repo_info": {
+                    "archived": false,
+                    "description": "KiCad 10 plugin + backend: deterministic, gate-verified PCB routing with an LLM as strategy-only orchestrator",
+                    "homepage": null,
+                    "id": 1468091067,
+                    "language": "Python",
+                    "license": "GPL-3.0",
+                    "last_commit": "2026-12-02T08:40:38Z",
+                    "open_issues": 37,
+                    "owner": "kaushikray2",
+                    "repo": "kicad-ai-router",
+                    "stars": 11,
+                    "topics": []
+                  },
+                  "first_seen": "2026-11-27T18:46:23.732Z"
                 },
                 {
                   "node_type": "item",
@@ -1119,7 +1119,7 @@
                     "id": 1438834011,
                     "language": "Python",
                     "license": "MIT",
-                    "last_commit": "2026-12-02T03:31:48Z",
+                    "last_commit": "2026-12-03T03:32:10Z",
                     "open_issues": 0,
                     "owner": "atuzlak",
                     "repo": "kicad-splitplane",
@@ -1301,10 +1301,10 @@
                     "language": "Python",
                     "license": "MIT",
                     "last_commit": "2026-11-13T09:54:15Z",
-                    "open_issues": 51,
+                    "open_issues": 50,
                     "owner": "openscopeproject",
                     "repo": "InteractiveHtmlBom",
-                    "stars": 4671,
+                    "stars": 4670,
                     "topics": [
                       "action-plugin",
                       "bom-tool",
@@ -1338,7 +1338,7 @@
                     "open_issues": 4,
                     "owner": "aklofas",
                     "repo": "kicad-happy",
-                    "stars": 1802,
+                    "stars": 1842,
                     "topics": [
                       "ai-skills",
                       "bom-management",
@@ -1464,10 +1464,10 @@
                     "language": "Python",
                     "license": "Apache-2.0",
                     "last_commit": "2026-12-01T16:38:50Z",
-                    "open_issues": 19,
+                    "open_issues": 20,
                     "owner": "krishna-swaroop",
                     "repo": "KiCAD-Prism",
-                    "stars": 335,
+                    "stars": 336,
                     "topics": []
                   },
                   "first_seen": "2026-10-16T13:51:38.454Z"
@@ -1505,11 +1505,11 @@
                     "id": 719551090,
                     "language": "Python",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-11-27T14:38:00Z",
+                    "last_commit": "2026-12-02T13:17:05Z",
                     "open_issues": 10,
                     "owner": "antmicro",
                     "repo": "gerber2ems",
-                    "stars": 280,
+                    "stars": 281,
                     "topics": [
                       "electromagnetic-simulation",
                       "fdtd",
@@ -1566,7 +1566,7 @@
                     "open_issues": 4,
                     "owner": "NBalciunas",
                     "repo": "kicad-rfsim",
-                    "stars": 153,
+                    "stars": 154,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T20:47:07.624Z"
@@ -1583,7 +1583,7 @@
                     "id": 1280911053,
                     "language": "TypeScript",
                     "license": "GPL-3.0",
-                    "last_commit": "2026-12-01T03:23:23Z",
+                    "last_commit": "2026-12-02T11:31:02Z",
                     "open_issues": 19,
                     "owner": "ZiroEDA",
                     "repo": "ziro-designer",
@@ -1667,7 +1667,7 @@
                     "open_issues": 3,
                     "owner": "flintt-dev",
                     "repo": "boardrepo-plugin",
-                    "stars": 15,
+                    "stars": 19,
                     "topics": [
                       "claude-plugin",
                       "codex-plugin",
@@ -1883,7 +1883,7 @@
                     "language": "Python",
                     "license": "MIT",
                     "last_commit": "2026-10-22T12:39:11Z",
-                    "open_issues": 0,
+                    "open_issues": 1,
                     "owner": "Koppar-AI",
                     "repo": "autorouter-bench",
                     "stars": 6,
@@ -2007,7 +2007,7 @@
                 "open_issues": 22,
                 "owner": "ruiqimao",
                 "repo": "keyboard-pcb-guide",
-                "stars": 4999,
+                "stars": 4997,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:47:07.624Z"
@@ -2174,7 +2174,7 @@
                 "open_issues": 0,
                 "owner": "way2pramil",
                 "repo": "awesome-kicad-projects",
-                "stars": 257,
+                "stars": 267,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -2198,7 +2198,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T06:42:18.473Z",
+    "last_updated": "2026-12-03T11:07:21.766Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome KiCad plugins and resources",
@@ -2206,8 +2206,8 @@
       "id": 358150819,
       "language": "Python",
       "license": "GPL-3.0",
-      "last_commit": "2026-11-27T12:13:35Z",
-      "open_issues": 1,
+      "last_commit": "2026-12-03T03:49:29Z",
+      "open_issues": 3,
       "owner": "joanbono",
       "repo": "awesome-kicad",
       "stars": 657,
